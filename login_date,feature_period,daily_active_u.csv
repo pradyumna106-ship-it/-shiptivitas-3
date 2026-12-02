@@ -1,0 +1,637 @@
+login_date,feature_period,daily_active_users
+2018-02-03,Before Feature Change,1
+2018-02-05,Before Feature Change,1
+2018-02-08,Before Feature Change,1
+2018-02-09,Before Feature Change,1
+2018-02-11,Before Feature Change,2
+2018-02-12,Before Feature Change,2
+2018-02-14,Before Feature Change,1
+2018-02-15,Before Feature Change,1
+2018-02-17,Before Feature Change,1
+2018-02-18,Before Feature Change,1
+2018-02-19,Before Feature Change,2
+2018-02-21,Before Feature Change,1
+2018-02-22,Before Feature Change,4
+2018-02-23,Before Feature Change,1
+2018-02-24,Before Feature Change,1
+2018-02-26,Before Feature Change,3
+2018-02-27,Before Feature Change,1
+2018-02-28,Before Feature Change,3
+2018-03-01,Before Feature Change,5
+2018-03-02,Before Feature Change,3
+2018-03-03,Before Feature Change,2
+2018-03-04,Before Feature Change,2
+2018-03-05,Before Feature Change,4
+2018-03-06,Before Feature Change,3
+2018-03-07,Before Feature Change,2
+2018-03-08,Before Feature Change,2
+2018-03-09,Before Feature Change,5
+2018-03-10,Before Feature Change,3
+2018-03-11,Before Feature Change,3
+2018-03-12,Before Feature Change,3
+2018-03-13,Before Feature Change,3
+2018-03-14,Before Feature Change,5
+2018-03-15,Before Feature Change,5
+2018-03-16,Before Feature Change,2
+2018-03-17,Before Feature Change,7
+2018-03-18,Before Feature Change,4
+2018-03-19,Before Feature Change,6
+2018-03-20,Before Feature Change,3
+2018-03-21,Before Feature Change,6
+2018-03-22,Before Feature Change,1
+2018-03-23,Before Feature Change,3
+2018-03-24,Before Feature Change,6
+2018-03-25,Before Feature Change,2
+2018-03-26,Before Feature Change,1
+2018-03-27,Before Feature Change,3
+2018-03-28,Before Feature Change,4
+2018-03-29,Before Feature Change,4
+2018-03-30,Before Feature Change,2
+2018-03-31,Before Feature Change,3
+2018-04-01,Before Feature Change,2
+2018-04-02,Before Feature Change,1
+2018-04-03,Before Feature Change,4
+2018-04-04,Before Feature Change,4
+2018-04-05,Before Feature Change,4
+2018-04-06,Before Feature Change,1
+2018-04-07,Before Feature Change,5
+2018-04-08,Before Feature Change,2
+2018-04-09,Before Feature Change,2
+2018-04-10,Before Feature Change,1
+2018-04-12,Before Feature Change,2
+2018-04-13,Before Feature Change,2
+2018-04-14,Before Feature Change,5
+2018-04-15,Before Feature Change,4
+2018-04-16,Before Feature Change,4
+2018-04-17,Before Feature Change,2
+2018-04-18,Before Feature Change,2
+2018-04-19,Before Feature Change,3
+2018-04-20,Before Feature Change,3
+2018-04-21,Before Feature Change,3
+2018-04-22,Before Feature Change,1
+2018-04-23,Before Feature Change,5
+2018-04-24,Before Feature Change,3
+2018-04-25,Before Feature Change,4
+2018-04-26,Before Feature Change,3
+2018-04-27,Before Feature Change,3
+2018-04-28,Before Feature Change,4
+2018-04-29,Before Feature Change,5
+2018-04-30,Before Feature Change,3
+2018-05-01,Before Feature Change,4
+2018-05-02,Before Feature Change,4
+2018-05-03,Before Feature Change,4
+2018-05-04,Before Feature Change,3
+2018-05-05,Before Feature Change,3
+2018-05-06,Before Feature Change,4
+2018-05-07,Before Feature Change,1
+2018-05-08,Before Feature Change,4
+2018-05-09,Before Feature Change,4
+2018-05-10,Before Feature Change,4
+2018-05-11,Before Feature Change,6
+2018-05-12,Before Feature Change,4
+2018-05-13,Before Feature Change,6
+2018-05-14,Before Feature Change,8
+2018-05-15,Before Feature Change,5
+2018-05-16,Before Feature Change,7
+2018-05-17,Before Feature Change,7
+2018-05-18,Before Feature Change,5
+2018-05-19,Before Feature Change,9
+2018-05-20,Before Feature Change,6
+2018-05-21,Before Feature Change,7
+2018-05-22,Before Feature Change,7
+2018-05-23,Before Feature Change,8
+2018-05-24,Before Feature Change,3
+2018-05-25,Before Feature Change,6
+2018-05-26,Before Feature Change,2
+2018-05-27,Before Feature Change,10
+2018-05-28,Before Feature Change,7
+2018-05-29,Before Feature Change,7
+2018-05-30,Before Feature Change,6
+2018-05-31,Before Feature Change,9
+2018-06-01,Before Feature Change,7
+2018-06-02,Before Feature Change,10
+2018-06-03,Before Feature Change,14
+2018-06-04,Before Feature Change,10
+2018-06-05,Before Feature Change,11
+2018-06-06,Before Feature Change,14
+2018-06-07,Before Feature Change,12
+2018-06-08,Before Feature Change,9
+2018-06-09,Before Feature Change,9
+2018-06-10,Before Feature Change,12
+2018-06-11,Before Feature Change,13
+2018-06-12,Before Feature Change,8
+2018-06-13,Before Feature Change,13
+2018-06-14,Before Feature Change,14
+2018-06-15,Before Feature Change,13
+2018-06-16,Before Feature Change,9
+2018-06-17,Before Feature Change,10
+2018-06-18,Before Feature Change,19
+2018-06-19,Before Feature Change,20
+2018-06-20,Before Feature Change,17
+2018-06-21,Before Feature Change,8
+2018-06-22,Before Feature Change,9
+2018-06-23,Before Feature Change,18
+2018-06-24,Before Feature Change,12
+2018-06-25,Before Feature Change,14
+2018-06-26,Before Feature Change,13
+2018-06-27,Before Feature Change,10
+2018-06-28,Before Feature Change,10
+2018-06-29,Before Feature Change,12
+2018-06-30,Before Feature Change,8
+2018-07-01,Before Feature Change,14
+2018-07-02,Before Feature Change,13
+2018-07-03,Before Feature Change,14
+2018-07-04,Before Feature Change,11
+2018-07-05,Before Feature Change,13
+2018-07-06,Before Feature Change,13
+2018-07-07,Before Feature Change,10
+2018-07-08,Before Feature Change,13
+2018-07-09,Before Feature Change,18
+2018-07-10,Before Feature Change,12
+2018-07-11,Before Feature Change,12
+2018-07-12,Before Feature Change,19
+2018-07-13,Before Feature Change,10
+2018-07-14,Before Feature Change,13
+2018-07-15,Before Feature Change,14
+2018-07-16,Before Feature Change,6
+2018-07-17,Before Feature Change,11
+2018-07-18,Before Feature Change,15
+2018-07-19,Before Feature Change,15
+2018-07-20,Before Feature Change,17
+2018-07-21,Before Feature Change,7
+2018-07-22,Before Feature Change,18
+2018-07-23,Before Feature Change,12
+2018-07-24,Before Feature Change,10
+2018-07-25,Before Feature Change,12
+2018-07-26,Before Feature Change,7
+2018-07-27,Before Feature Change,12
+2018-07-28,Before Feature Change,14
+2018-07-29,Before Feature Change,15
+2018-07-30,Before Feature Change,15
+2018-07-31,Before Feature Change,15
+2018-08-01,Before Feature Change,15
+2018-08-02,Before Feature Change,11
+2018-08-03,Before Feature Change,10
+2018-08-04,Before Feature Change,15
+2018-08-05,Before Feature Change,15
+2018-08-06,Before Feature Change,12
+2018-08-07,Before Feature Change,13
+2018-08-08,Before Feature Change,13
+2018-08-09,Before Feature Change,10
+2018-08-10,Before Feature Change,14
+2018-08-11,Before Feature Change,17
+2018-08-12,Before Feature Change,11
+2018-08-13,Before Feature Change,13
+2018-08-14,Before Feature Change,14
+2018-08-15,Before Feature Change,11
+2018-08-16,Before Feature Change,15
+2018-08-17,Before Feature Change,18
+2018-08-18,Before Feature Change,11
+2018-08-19,Before Feature Change,9
+2018-08-20,Before Feature Change,16
+2018-08-21,Before Feature Change,23
+2018-08-22,Before Feature Change,10
+2018-08-23,Before Feature Change,13
+2018-08-24,Before Feature Change,8
+2018-08-25,Before Feature Change,10
+2018-08-26,Before Feature Change,14
+2018-08-27,Before Feature Change,13
+2018-08-28,Before Feature Change,11
+2018-08-29,Before Feature Change,10
+2018-08-30,Before Feature Change,12
+2018-08-31,Before Feature Change,10
+2018-09-01,Before Feature Change,13
+2018-09-02,Before Feature Change,16
+2018-09-03,Before Feature Change,10
+2018-09-04,Before Feature Change,8
+2018-09-05,Before Feature Change,17
+2018-09-06,Before Feature Change,9
+2018-09-07,Before Feature Change,11
+2018-09-08,Before Feature Change,16
+2018-09-09,Before Feature Change,12
+2018-09-10,Before Feature Change,11
+2018-09-11,Before Feature Change,20
+2018-09-12,Before Feature Change,11
+2018-09-13,Before Feature Change,12
+2018-09-14,Before Feature Change,7
+2018-09-15,Before Feature Change,9
+2018-09-16,Before Feature Change,12
+2018-09-17,Before Feature Change,9
+2018-09-18,Before Feature Change,12
+2018-09-19,Before Feature Change,16
+2018-09-20,Before Feature Change,15
+2018-09-21,Before Feature Change,15
+2018-09-22,Before Feature Change,10
+2018-09-23,Before Feature Change,10
+2018-09-24,Before Feature Change,7
+2018-09-25,Before Feature Change,12
+2018-09-26,Before Feature Change,13
+2018-09-27,Before Feature Change,11
+2018-09-28,Before Feature Change,15
+2018-09-29,Before Feature Change,10
+2018-09-30,Before Feature Change,11
+2018-10-01,Before Feature Change,8
+2018-10-02,Before Feature Change,11
+2018-10-03,Before Feature Change,7
+2018-10-04,Before Feature Change,12
+2018-10-05,Before Feature Change,19
+2018-10-06,Before Feature Change,11
+2018-10-07,Before Feature Change,13
+2018-10-08,Before Feature Change,15
+2018-10-09,Before Feature Change,9
+2018-10-10,Before Feature Change,8
+2018-10-11,Before Feature Change,8
+2018-10-12,Before Feature Change,12
+2018-10-13,Before Feature Change,14
+2018-10-14,Before Feature Change,9
+2018-10-15,Before Feature Change,14
+2018-10-16,Before Feature Change,5
+2018-10-17,Before Feature Change,10
+2018-10-18,Before Feature Change,12
+2018-10-19,Before Feature Change,9
+2018-10-20,Before Feature Change,12
+2018-10-21,Before Feature Change,12
+2018-10-22,Before Feature Change,9
+2018-10-23,Before Feature Change,9
+2018-10-24,Before Feature Change,10
+2018-10-25,Before Feature Change,9
+2018-10-26,Before Feature Change,10
+2018-10-27,Before Feature Change,6
+2018-10-28,Before Feature Change,10
+2018-10-29,Before Feature Change,9
+2018-10-30,Before Feature Change,12
+2018-10-31,Before Feature Change,12
+2018-11-01,Before Feature Change,15
+2018-11-02,Before Feature Change,16
+2018-11-03,Before Feature Change,12
+2018-11-04,Before Feature Change,10
+2018-11-05,Before Feature Change,14
+2018-11-06,Before Feature Change,17
+2018-11-07,Before Feature Change,13
+2018-11-08,Before Feature Change,15
+2018-11-09,Before Feature Change,11
+2018-11-10,Before Feature Change,10
+2018-11-11,Before Feature Change,17
+2018-11-12,Before Feature Change,6
+2018-11-13,Before Feature Change,7
+2018-11-14,Before Feature Change,8
+2018-11-15,Before Feature Change,12
+2018-11-16,Before Feature Change,14
+2018-11-17,Before Feature Change,16
+2018-11-18,Before Feature Change,17
+2018-11-19,Before Feature Change,16
+2018-11-20,Before Feature Change,15
+2018-11-21,Before Feature Change,11
+2018-11-22,Before Feature Change,11
+2018-11-23,Before Feature Change,11
+2018-11-24,Before Feature Change,8
+2018-11-25,Before Feature Change,12
+2018-11-26,Before Feature Change,11
+2018-11-27,Before Feature Change,13
+2018-11-28,Before Feature Change,16
+2018-11-29,Before Feature Change,10
+2018-11-30,Before Feature Change,14
+2018-12-01,Before Feature Change,13
+2018-12-02,Before Feature Change,16
+2018-12-03,Before Feature Change,8
+2018-12-04,Before Feature Change,14
+2018-12-05,Before Feature Change,11
+2018-12-06,Before Feature Change,10
+2018-12-07,Before Feature Change,8
+2018-12-08,Before Feature Change,13
+2018-12-09,Before Feature Change,9
+2018-12-10,Before Feature Change,14
+2018-12-11,Before Feature Change,9
+2018-12-12,Before Feature Change,7
+2018-12-13,Before Feature Change,14
+2018-12-14,Before Feature Change,9
+2018-12-15,Before Feature Change,8
+2018-12-16,Before Feature Change,14
+2018-12-17,Before Feature Change,15
+2018-12-18,Before Feature Change,9
+2018-12-19,Before Feature Change,8
+2018-12-20,Before Feature Change,14
+2018-12-21,Before Feature Change,8
+2018-12-22,Before Feature Change,10
+2018-12-23,Before Feature Change,13
+2018-12-24,Before Feature Change,11
+2018-12-25,Before Feature Change,14
+2018-12-26,Before Feature Change,10
+2018-12-27,Before Feature Change,14
+2018-12-28,Before Feature Change,16
+2018-12-29,Before Feature Change,13
+2018-12-30,Before Feature Change,8
+2018-12-31,Before Feature Change,10
+2019-01-01,Before Feature Change,13
+2019-01-02,Before Feature Change,14
+2019-01-03,Before Feature Change,12
+2019-01-04,Before Feature Change,6
+2019-01-05,Before Feature Change,9
+2019-01-06,Before Feature Change,11
+2019-01-07,Before Feature Change,11
+2019-01-08,Before Feature Change,7
+2019-01-09,Before Feature Change,10
+2019-01-10,Before Feature Change,9
+2019-01-11,Before Feature Change,10
+2019-01-12,Before Feature Change,14
+2019-01-13,Before Feature Change,11
+2019-01-14,Before Feature Change,13
+2019-01-15,Before Feature Change,8
+2019-01-16,Before Feature Change,5
+2019-01-17,Before Feature Change,12
+2019-01-18,Before Feature Change,15
+2019-01-19,Before Feature Change,7
+2019-01-20,Before Feature Change,10
+2019-01-21,Before Feature Change,12
+2019-01-22,Before Feature Change,14
+2019-01-23,Before Feature Change,7
+2019-01-24,Before Feature Change,10
+2019-01-25,Before Feature Change,15
+2019-01-26,Before Feature Change,6
+2019-01-27,Before Feature Change,7
+2019-01-28,Before Feature Change,14
+2019-01-29,Before Feature Change,7
+2019-01-30,Before Feature Change,10
+2019-01-31,Before Feature Change,8
+2019-02-01,Before Feature Change,10
+
+card_id,card_name,change_date,total_status_changes
+24,"Okuneva, Reynolds and Buckridge",2018-06-28,1
+83,"Langosh, Hahn and Ullrich",2018-07-07,1
+128,"Wisozk, Ferry and Padberg",2018-07-08,1
+66,Beatty-Wisozk,2018-07-20,1
+45,Schmitt-Collier,2018-07-21,1
+18,"Schoen, Streich and Wolff",2018-07-25,1
+55,Roberts-Willms,2018-08-02,1
+121,Schaefer LLC,2018-08-05,1
+111,Lehner PLC,2018-08-09,1
+90,Olson-Jacobson,2018-08-11,1
+11,Hettinger-Parker,2018-08-23,1
+53,Leuschke Ltd,2018-08-24,1
+130,Hessel Group,2018-08-28,1
+182,Kihn and Sons,2018-08-30,1
+111,Lehner PLC,2018-09-03,1
+125,Murphy-Haley,2018-09-05,1
+35,Farrell-Powlowski,2018-09-07,1
+165,Gaylord and Sons,2018-09-11,1
+106,Waelchi-Wintheiser,2018-09-12,1
+18,"Schoen, Streich and Wolff",2018-09-16,1
+149,Friesen and Sons,2018-09-17,1
+9,Waelchi-Haag,2018-09-23,1
+80,Roob and Sons,2018-09-28,1
+90,Olson-Jacobson,2018-09-29,1
+19,Barrows-Abshire,2018-10-01,1
+38,Leuschke Group,2018-10-01,1
+168,"Powlowski, Adams and Weimann",2018-10-05,1
+136,Ferry PLC,2018-10-10,1
+6,Luettgen-Kling,2018-10-15,1
+73,Walsh-Wyman,2018-10-15,1
+36,"Welch, Considine and Tremblay",2018-10-16,1
+28,Robel Ltd,2018-10-17,1
+55,Roberts-Willms,2018-10-22,1
+163,"Marks, Funk and Ullrich",2018-10-22,1
+187,Kutch-Mueller,2018-10-23,1
+79,"Koelpin, Stiedemann and Ratke",2018-10-25,1
+130,Hessel Group,2018-10-25,1
+46,Mayert and Sons,2018-10-28,1
+174,Mraz-Mills,2018-10-29,1
+126,Wuckert-Champlin,2018-11-04,1
+59,Collier Ltd,2018-11-05,1
+174,Mraz-Mills,2018-11-06,1
+200,"Breitenberg, Waelchi and Murphy",2018-11-07,1
+66,Beatty-Wisozk,2018-11-10,1
+143,O'Kon Group,2018-11-10,1
+26,Ledner-Hoppe,2018-11-11,1
+54,"Ledner, Schmitt and Adams",2018-11-11,1
+101,"Moore, Daugherty and Fadel",2018-11-11,1
+13,Doyle and Sons,2018-11-12,1
+23,"Wehner, Morissette and Hoppe",2018-11-13,1
+119,"Hoeger, Christiansen and Ward",2018-11-13,1
+120,Walsh Ltd,2018-11-13,1
+133,Dickinson PLC,2018-11-13,1
+189,O'Keefe Inc,2018-11-13,1
+51,Jerde-Hackett,2018-11-14,1
+176,Krajcik LLC,2018-11-14,1
+158,"Howell, Schuppe and Keeling",2018-11-17,1
+186,Lynch-Keebler,2018-11-17,1
+53,Leuschke Ltd,2018-11-20,1
+128,"Wisozk, Ferry and Padberg",2018-11-21,1
+83,"Langosh, Hahn and Ullrich",2018-11-22,1
+120,Walsh Ltd,2018-11-23,1
+193,Moen and Sons,2018-11-23,1
+21,"Weissnat, Lehner and Torp",2018-11-24,1
+94,"Schuppe, Mitchell and Hilll",2018-11-24,1
+168,"Powlowski, Adams and Weimann",2018-11-24,1
+74,Veum-Rowe,2018-11-26,1
+27,Schroeder-Blanda,2018-11-27,1
+20,Schmeler Group,2018-11-28,1
+99,Greenfelder Inc,2018-11-28,1
+181,McCullough-Spencer,2018-11-28,1
+189,O'Keefe Inc,2018-11-28,1
+200,"Breitenberg, Waelchi and Murphy",2018-11-28,1
+19,Barrows-Abshire,2018-11-29,1
+164,Lemke-Heidenreich,2018-11-29,1
+116,Aufderhar-Hahn,2018-11-30,1
+130,Hessel Group,2018-11-30,1
+158,"Howell, Schuppe and Keeling",2018-11-30,1
+6,Luettgen-Kling,2018-12-01,1
+141,"Crona, Walter and Rutherford",2018-12-01,1
+171,Torphy Ltd,2018-12-02,1
+195,Hermann PLC,2018-12-03,1
+85,"Jerde, Breitenberg and Cronin",2018-12-06,1
+104,"Ernser, O'Keefe and Rice",2018-12-06,1
+98,Anderson-Hane,2018-12-07,1
+141,"Crona, Walter and Rutherford",2018-12-07,1
+173,"Schumm, Toy and Moore",2018-12-09,1
+24,"Okuneva, Reynolds and Buckridge",2018-12-10,1
+27,Schroeder-Blanda,2018-12-11,1
+102,Howell Inc,2018-12-11,1
+177,"Wisoky, Murazik and Sawayn",2018-12-11,1
+138,Berge-Ortiz,2018-12-12,1
+28,Robel Ltd,2018-12-14,1
+178,O'Kon-Hickle,2018-12-14,1
+14,Jaskolski-Senger,2018-12-15,1
+80,Roob and Sons,2018-12-15,1
+60,Satterfield-Halvorson,2018-12-16,1
+107,"Pfannerstill, Willms and Rutherford",2018-12-18,1
+118,Casper Ltd,2018-12-18,1
+46,Mayert and Sons,2018-12-19,1
+160,Watsica LLC,2018-12-20,1
+9,Waelchi-Haag,2018-12-21,1
+34,"Deckow, Lindgren and Moen",2018-12-22,1
+118,Casper Ltd,2018-12-23,1
+164,Lemke-Heidenreich,2018-12-23,1
+5,Kunde Group,2018-12-24,1
+22,"Waters, Lockman and Keebler",2018-12-24,1
+76,Hauck-Huel,2018-12-24,1
+100,"Gusikowski, Lowe and Gutmann",2018-12-24,1
+82,Walter Ltd,2018-12-25,1
+57,DuBuque PLC,2018-12-26,1
+71,Dietrich-Ebert,2018-12-26,1
+144,"Abshire, Sipes and O'Kon",2018-12-26,1
+192,Hirthe and Sons,2018-12-26,1
+14,Jaskolski-Senger,2018-12-27,1
+69,"Effertz, Schamberger and Koepp",2018-12-27,1
+49,Little PLC,2018-12-28,1
+16,Lang-Homenick,2018-12-29,1
+37,Lemke-Jacobs,2018-12-29,1
+96,Kuhlman-Carroll,2018-12-29,1
+124,"Hand, Kautzer and Kunde",2018-12-29,1
+156,"Muller, Will and Kuphal",2018-12-29,1
+185,"Wisozk, Olson and Keebler",2018-12-29,1
+138,Berge-Ortiz,2018-12-30,1
+79,"Koelpin, Stiedemann and Ratke",2018-12-31,1
+7,Sanford Ltd,2019-01-01,1
+17,Price PLC,2019-01-01,1
+21,"Weissnat, Lehner and Torp",2019-01-01,1
+71,Dietrich-Ebert,2019-01-01,1
+31,Hodkiewicz-Gutkowski,2019-01-02,1
+56,Schowalter Inc,2019-01-02,1
+132,Leannon LLC,2019-01-02,1
+163,"Marks, Funk and Ullrich",2019-01-02,1
+198,Mitchell-Schoen,2019-01-02,1
+62,"Huels, Hettinger and Boyer",2019-01-03,1
+151,Christiansen Group,2019-01-03,1
+196,"Williamson, Ratke and Weissnat",2019-01-03,1
+74,Veum-Rowe,2019-01-04,1
+159,"Bechtelar, Haley and Hahn",2019-01-04,1
+40,Prosacco Ltd,2019-01-05,1
+103,Fadel-Wilderman,2019-01-05,1
+137,Osinski Inc,2019-01-05,1
+199,Bergstrom-Bruen,2019-01-05,1
+192,Hirthe and Sons,2019-01-06,1
+89,Satterfield and Sons,2019-01-07,1
+198,Mitchell-Schoen,2019-01-07,1
+73,Walsh-Wyman,2019-01-08,1
+133,Dickinson PLC,2019-01-08,1
+149,Friesen and Sons,2019-01-08,1
+5,Kunde Group,2019-01-09,1
+175,Bauch-Strosin,2019-01-09,1
+178,O'Kon-Hickle,2019-01-09,1
+170,Stracke-Adams,2019-01-10,1
+189,O'Keefe Inc,2019-01-10,1
+3,"Carroll, Lindgren and Schoen",2019-01-11,1
+13,Doyle and Sons,2019-01-11,1
+22,"Waters, Lockman and Keebler",2019-01-11,1
+69,"Effertz, Schamberger and Koepp",2019-01-11,1
+94,"Schuppe, Mitchell and Hilll",2019-01-11,1
+142,Mayert-Hane,2019-01-11,1
+101,"Moore, Daugherty and Fadel",2019-01-12,1
+180,"Ullrich, Blanda and Stokes",2019-01-12,1
+22,"Waters, Lockman and Keebler",2019-01-13,1
+61,Shanahan-Romaguera,2019-01-13,1
+65,"Rohan, Beer and Murray",2019-01-13,1
+68,"Kshlerin, Krajcik and Brown",2019-01-13,1
+129,Bauch LLC,2019-01-13,1
+146,"Bogan, Hyatt and Robel",2019-01-13,1
+148,Schmitt Inc,2019-01-13,1
+157,Pagac-Hintz,2019-01-13,1
+196,"Williamson, Ratke and Weissnat",2019-01-13,1
+3,"Carroll, Lindgren and Schoen",2019-01-14,1
+77,Greenfelder-Okuneva,2019-01-14,1
+112,McKenzie-Hahn,2019-01-14,1
+143,O'Kon Group,2019-01-14,1
+61,Shanahan-Romaguera,2019-01-15,1
+152,Gerlach Inc,2019-01-15,1
+34,"Deckow, Lindgren and Moen",2019-01-16,1
+114,Dicki LLC,2019-01-16,1
+170,Stracke-Adams,2019-01-16,1
+185,"Wisozk, Olson and Keebler",2019-01-16,1
+96,Kuhlman-Carroll,2019-01-17,1
+106,Waelchi-Wintheiser,2019-01-17,1
+161,Jaskolski-McClure,2019-01-17,1
+166,Ortiz-Lesch,2019-01-17,1
+7,Sanford Ltd,2019-01-18,1
+75,Kshlerin-Hilll,2019-01-18,1
+108,"Kutch, Altenwerth and Deckow",2019-01-18,1
+114,Dicki LLC,2019-01-18,1
+173,"Schumm, Toy and Moore",2019-01-18,1
+49,Little PLC,2019-01-19,1
+102,Howell Inc,2019-01-19,1
+108,"Kutch, Altenwerth and Deckow",2019-01-19,1
+67,Champlin-Bosco,2019-01-20,1
+86,Steuber-Miller,2019-01-20,1
+95,Rutherford-Wisoky,2019-01-20,1
+127,White Ltd,2019-01-20,1
+161,Jaskolski-McClure,2019-01-20,1
+37,Lemke-Jacobs,2019-01-21,1
+159,"Bechtelar, Haley and Hahn",2019-01-21,1
+12,Moore Ltd,2019-01-22,1
+51,Jerde-Hackett,2019-01-22,1
+103,Fadel-Wilderman,2019-01-22,1
+148,Schmitt Inc,2019-01-22,1
+12,Moore Ltd,2019-01-23,1
+50,McLaughlin PLC,2019-01-23,1
+75,Kshlerin-Hilll,2019-01-23,1
+195,Hermann PLC,2019-01-23,1
+25,"Ernser, Schroeder and Swaniawski",2019-01-24,1
+115,"Ondricka, Brakus and Littel",2019-01-24,1
+143,O'Kon Group,2019-01-24,1
+175,Bauch-Strosin,2019-01-24,1
+189,O'Keefe Inc,2019-01-24,1
+50,McLaughlin PLC,2019-01-25,1
+109,"Heaney, Buckridge and Jast",2019-01-25,1
+123,"Ratke, Powlowski and Altenwerth",2019-01-25,1
+137,Osinski Inc,2019-01-25,1
+143,O'Kon Group,2019-01-25,1
+179,"Moore, Blanda and Hyatt",2019-01-25,1
+191,Beatty-Larson,2019-01-25,1
+194,Wolff LLC,2019-01-25,1
+2,"Jacobson, Mertz and Kiehn",2019-01-26,1
+139,Jacobi PLC,2019-01-26,1
+142,Mayert-Hane,2019-01-26,1
+38,Leuschke Group,2019-01-27,1
+78,Osinski Ltd,2019-01-27,1
+113,"Ziemann, Kutch and Schiller",2019-01-27,1
+145,Cronin-Kulas,2019-01-27,1
+147,"Boehm, West and Oberbrunner",2019-01-27,1
+157,Pagac-Hintz,2019-01-27,1
+25,"Ernser, Schroeder and Swaniawski",2019-01-28,1
+33,"Bauch, Beahan and Nienow",2019-01-28,1
+42,"Dibbert, Boyle and Hane",2019-01-28,1
+59,Collier Ltd,2019-01-28,1
+67,Champlin-Bosco,2019-01-28,1
+166,Ortiz-Lesch,2019-01-28,1
+187,Kutch-Mueller,2019-01-28,1
+191,Beatty-Larson,2019-01-28,1
+76,Hauck-Huel,2019-01-29,1
+105,Haag PLC,2019-01-29,1
+109,"Heaney, Buckridge and Jast",2019-01-29,1
+150,"Homenick, Block and Abernathy",2019-01-29,1
+152,Gerlach Inc,2019-01-29,1
+176,Krajcik LLC,2019-01-29,1
+181,McCullough-Spencer,2019-01-29,1
+187,Kutch-Mueller,2019-01-29,3
+200,"Breitenberg, Waelchi and Murphy",2019-01-29,1
+33,"Bauch, Beahan and Nienow",2019-01-30,1
+78,Osinski Ltd,2019-01-30,1
+89,Satterfield and Sons,2019-01-30,1
+92,Breitenberg-Streich,2019-01-30,1
+95,Rutherford-Wisoky,2019-01-30,1
+137,Osinski Inc,2019-01-30,1
+169,Kutch-Nitzsche,2019-01-30,1
+199,Bergstrom-Bruen,2019-01-30,1
+2,"Jacobson, Mertz and Kiehn",2019-01-31,1
+40,Prosacco Ltd,2019-01-31,1
+42,"Dibbert, Boyle and Hane",2019-01-31,1
+43,Kuphal-Rempel,2019-01-31,1
+81,Smitham-Dickinson,2019-01-31,2
+86,Steuber-Miller,2019-01-31,1
+91,Kuhlman-Parker,2019-01-31,1
+92,Breitenberg-Streich,2019-01-31,1
+105,Haag PLC,2019-01-31,1
+113,"Ziemann, Kutch and Schiller",2019-01-31,1
+147,"Boehm, West and Oberbrunner",2019-01-31,1
+150,"Homenick, Block and Abernathy",2019-01-31,1
+152,Gerlach Inc,2019-01-31,1
+169,Kutch-Nitzsche,2019-01-31,1
+180,"Ullrich, Blanda and Stokes",2019-01-31,1
+183,Cassin PLC,2019-01-31,1
+29,Legros-Morissette,2019-02-01,2
+30,"Sporer, Gislason and Abshire",2019-02-01,2
+43,Kuphal-Rempel,2019-02-01,1
+56,Schowalter Inc,2019-02-01,1
+119,"Hoeger, Christiansen and Ward",2019-02-01,1
+137,Osinski Inc,2019-02-01,1
+147,"Boehm, West and Oberbrunner",2019-02-01,2
+190,"Ullrich, Koepp and Ondricka",2019-02-01,2
